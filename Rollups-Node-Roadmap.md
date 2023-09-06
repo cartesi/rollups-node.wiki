@@ -1,5 +1,3 @@
-# Roadmap
-
 This page hosts the Cartesi Rollups Node's roadmap, which comprises the following initiatives.
 The initiatives are sorted by their priority.
 
