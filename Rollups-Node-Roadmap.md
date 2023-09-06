@@ -50,6 +50,7 @@ Once we do that, the node will interact directly with the Cartesi Machine instea
 ## Remove Redis
 
 By removing Redis, we reduce the dependency on external services, making deploying the node on the cloud and running it locally more accessible.
+We still have to investigate whether we can replace Redis only with Postgres or if we should change the database as well.
 
 ## Support file database
 
