@@ -57,6 +57,9 @@ We still have to investigate whether we can replace Redis only with Postgres or 
 Running the node without service dependencies (e.g., Postgres) should be easy.
 We should add the possibility of storing the Node data in a file database such as SQLite.
 
-## Browser Support
+## Improve Distribution
 
-The reader part of the node should be able to run in the browser to improve the Node distribution.
+We should improve how the node is distributed to end users.
+One option would be running it in the browser, which involves creating a simplified node version.
+Another option is distributing binaries for the most common systems.
+Go will help us do the second option.
