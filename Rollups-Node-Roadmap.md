@@ -40,7 +40,7 @@ In Lambda, the Cartesi machine restarts at every input, starting from a clean sl
 
 The node is written in Rust, a very performant and safe language.
 However, using Rust comes with developers spending a lot of time on idiosyncrasies.
-We should choose a programming language that balances safety and productivity well.
+In https://github.com/cartesi/rollups-node/issues/72, we decided to use Go as the next programming language for the node.
 
 ## Refactor server-manager
 
