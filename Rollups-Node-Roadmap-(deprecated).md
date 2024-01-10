@@ -1,0 +1,1 @@
+This page is now deprecated. For the Rollups Node roadmap, check the backlog at https://github.com/orgs/cartesi/projects/1/views/2. For a more higher-level Cartesi roadmap, check the governance forum at https://governance.cartesi.io/c/technical-vision-forum/13
